@@ -1,0 +1,152 @@
+{
+  "id": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "pipeline_tag": "text-classification",
+  "library_name": "transformers",
+  "downloads": 3145840,
+  "gated": false,
+  "cardData": {
+    "language": "en",
+    "license": "apache-2.0",
+    "datasets": [
+      "sst2",
+      "glue"
+    ],
+    "model-index": [
+      {
+        "name": "distilbert-base-uncased-finetuned-sst-2-english",
+        "results": [
+          {
+            "task": {
+              "type": "text-classification",
+              "name": "Text Classification"
+            },
+            "dataset": {
+              "name": "glue",
+              "type": "glue",
+              "config": "sst2",
+              "split": "validation"
+            },
+            "metrics": [
+              {
+                "type": "accuracy",
+                "value": 0.9105504587155964,
+                "name": "Accuracy",
+                "verified": true
+              },
+              {
+                "type": "precision",
+                "value": 0.8978260869565218,
+                "name": "Precision",
+                "verified": true
+              },
+              {
+                "type": "recall",
+                "value": 0.9301801801801802,
+                "name": "Recall",
+                "verified": true
+              },
+              {
+                "type": "auc",
+                "value": 0.9716626673402374,
+                "name": "AUC",
+                "verified": true
+              },
+              {
+                "type": "f1",
+                "value": 0.9137168141592922,
+                "name": "F1",
+                "verified": true
+              },
+              {
+                "type": "loss",
+                "value": 0.39013850688934326,
+                "name": "loss",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "task": {
+              "type": "text-classification",
+              "name": "Text Classification"
+            },
+            "dataset": {
+              "name": "sst2",
+              "type": "sst2",
+              "config": "default",
+              "split": "train"
+            },
+            "metrics": [
+              {
+                "type": "accuracy",
+                "value": 0.9885521685548412,
+                "name": "Accuracy",
+                "verified": true
+              },
+              {
+                "type": "precision",
+                "value": 0.9881965062029833,
+                "name": "Precision Macro",
+                "verified": true
+              },
+              {
+                "type": "precision",
+                "value": 0.9885521685548412,
+                "name": "Precision Micro",
+                "verified": true
+              },
+              {
+                "type": "precision",
+                "value": 0.9885639626373408,
+                "name": "Precision Weighted",
+                "verified": true
+              },
+              {
+                "type": "recall",
+                "value": 0.9886145346602994,
+                "name": "Recall Macro",
+                "verified": true
+              },
+              {
+                "type": "recall",
+                "value": 0.9885521685548412,
+                "name": "Recall Micro",
+                "verified": true
+              },
+              {
+                "type": "recall",
+                "value": 0.9885521685548412,
+                "name": "Recall Weighted",
+                "verified": true
+              },
+              {
+                "type": "f1",
+                "value": 0.9884019815052447,
+                "name": "F1 Macro",
+                "verified": true
+              },
+              {
+                "type": "f1",
+                "value": 0.9885521685548412,
+                "name": "F1 Micro",
+                "verified": true
+              },
+              {
+                "type": "f1",
+                "value": 0.9885546181087554,
+                "name": "F1 Weighted",
+                "verified": true
+              },
+              {
+                "type": "loss",
+                "value": 0.040652573108673096,
+                "name": "loss",
+                "verified": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

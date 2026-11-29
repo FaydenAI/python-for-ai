@@ -1,0 +1,10 @@
+{
+  "id": "openai-community/gpt2",
+  "pipeline_tag": "text-generation",
+  "downloads": 32586689,
+  "likes": 4379,
+  "cardData": {
+    "license": "mit",
+    "language": "en"
+  }
+}
