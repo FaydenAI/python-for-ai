@@ -9,8 +9,8 @@ It takes about 3 hours. You need: your own computer, with uv; about 1 GB of disk
 Work in `starter/`, one step at a time: `starter/GUIDE.md` has the steps, and each one names the file you write and the test that tells you it works. `solution/` is the finished project: read it when you are stuck, or afterwards, to compare.
 
 ```bash
-git clone https://github.com/FaydenAI/python-for-ai.git
-cd python-for-ai/project/starter
+git clone https://github.com/FaydenAI/learn-python-for-ai.git
+cd learn-python-for-ai/project/starter
 uv sync
 ```
 
