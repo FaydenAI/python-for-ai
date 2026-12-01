@@ -7,7 +7,7 @@ api = "https://huggingface.co/api"
 
 def model_info(name):
     url = api + "/models/" + name
-    r = requests.get(url)
+    r = requests.get(url, timeout=10)
     r.raise_for_status()
     return r.json()
 

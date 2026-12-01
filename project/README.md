@@ -2,7 +2,7 @@
 
 You build a project that downloads a sentiment model and its test sentences from the Hugging Face Hub, checks the accuracy the model's page claims, and tries the model on reviews you wrote yourself. This is the project of *Python for AI* on [faydenai.com](https://faydenai.com/learn/python-for-ai/py-first-model).
 
-It takes about 3 hours. You need: your own computer, with uv; about 1 GB of disk for the packages, the model and the sentences.
+It takes about 3 hours. You need: your own computer, with uv; Windows, Linux or a Mac with Apple silicon, since PyTorch no longer ships for Intel Macs; about 1 GB of disk for the packages, the model and the sentences.
 
 ## How to do it
 

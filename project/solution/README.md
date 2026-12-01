@@ -6,7 +6,7 @@ This is the finished project. You build it yourself in `../starter/`, one step a
 
 ## Set it up
 
-You need [uv](https://docs.astral.sh/uv/getting-started/installation/). In this folder:
+You need [uv](https://docs.astral.sh/uv/getting-started/installation/), on Windows, Linux or a Mac with Apple silicon: PyTorch no longer ships for Intel Macs. In this folder:
 
 ```bash
 uv sync

@@ -8,7 +8,7 @@ Before you download a model, read what its page says: what it does, its licence,
 
 ### Step 1.1: Run the tests
 
-Every step has a test that tells you when it works. Run them all now. They fail, and that is expected: each failure names the step that makes it pass. `uv run` runs a command in the project's environment, so there is nothing to activate.
+Every step has a test that tells you when it works. Run them all now. They fail, and that is expected: each step below names the test it makes pass. `uv run` runs a command in the project's environment, so there is nothing to activate.
 
 ```bash
 uv run pytest
@@ -23,7 +23,7 @@ FAILED tests/test_hub.py::test_claimed_accuracy_on_validation
 
 ### Step 1.2: The task, the licence and the downloads
 
-In `hub.py`, `model_info` asks the Hub about a model and gives back its JSON as a dict. `r.raise_for_status()` stops the program when the status is not 200, so an error message is never read as data. Finish `facts`: it gives back the model's task, its licence and its downloads. The tests use a copy of the Hub's answer, `tests/model-card.json`, so they need no network. Open it, and find where each value sits.
+In `hub.py`, `model_info` asks the Hub about a model and gives back its JSON as a dict. `timeout=10` stops waiting after ten seconds if the Hub does not answer, and `r.raise_for_status()` stops the program when the status is not 200, so an error message is never read as data. Finish `facts`: it gives back the model's task, its licence and its downloads. The tests use a copy of the Hub's answer, `tests/model-card.json`, so they need no network. Open it, and find where each value sits.
 
 Build: `hub.py`
 

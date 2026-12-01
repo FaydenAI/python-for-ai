@@ -6,13 +6,13 @@ You build it here, one step at a time. `GUIDE.md` has the steps: each one names 
 
 ## Set it up
 
-You need [uv](https://docs.astral.sh/uv/getting-started/installation/). In this folder:
+You need [uv](https://docs.astral.sh/uv/getting-started/installation/), on Windows, Linux or a Mac with Apple silicon: PyTorch no longer ships for Intel Macs. In this folder:
 
 ```bash
 uv sync
 uv run pytest
 ```
 
-`uv sync` makes the project's environment in `.venv` and installs what `pyproject.toml` lists. `uv run` runs a command in that environment, so there is nothing to activate. The tests fail at first: each one names the step that makes it pass.
+`uv sync` makes the project's environment in `.venv` and installs what `pyproject.toml` lists. `uv run` runs a command in that environment, so there is nothing to activate. The tests fail at first: each step of `GUIDE.md` names the test it makes pass.
 
 The first test that runs the model downloads it, about 270 MB. No account or key is needed.
